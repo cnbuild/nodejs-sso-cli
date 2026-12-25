@@ -1,0 +1,47 @@
+{
+  "name": "wallet-cli",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local multichain wallet CLI for a MetaMask Secret Recovery Phrase: Bitcoin, Ethereum, TRON, Polygon, Solana, BNB Smart Chain, Base and Arbitrum.",
+  "type": "module",
+  "engines": {
+    "node": "^22.22.2 || >=24.15.0"
+  },
+  "scripts": {
+    "start": "tsx src/cli.ts",
+    "check": "tsx src/cli.ts check",
+    "accounts": "tsx src/cli.ts accounts",
+    "balance": "tsx src/cli.ts balance",
+    "transfer": "tsx src/cli.ts transfer",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test test/*.test.ts",
+    "live-test": "tsx scripts/live-test.ts"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "10.0.0",
+    "@metamask/key-tree": "11.0.0",
+    "@noble/hashes": "2.5.0",
+    "@scure/base": "2.5.1",
+    "@scure/bip32": "2.5.0",
+    "@scure/bip39": "2.5.0",
+    "@scure/btc-signer": "2.5.0",
+    "@solana-program/compute-budget": "0.20.0",
+    "@solana-program/system": "0.16.0",
+    "@solana-program/token": "0.19.0",
+    "@solana/kit": "8.6.0",
+    "@solana/rpc-spec-types": "8.6.0",
+    "commander": "15.1.0",
+    "picocolors": "1.1.1",
+    "tronweb": "6.5.2",
+    "viem": "2.58.13"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "tsx": "4.23.16",
+    "typescript": "7.0.2"
+  },
+  "overrides": {
+    "semver": "7.8.6",
+    "ws": "8.23.3"
+  }
+}

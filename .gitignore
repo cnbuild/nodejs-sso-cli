@@ -1,0 +1,7 @@
+node_modules/
+dist/
+# Holds your Secret Recovery Phrase. Never commit or share it.
+.env
+.env.*
+!.env.example
+*.log
